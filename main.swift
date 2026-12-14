@@ -35,6 +35,7 @@ func show(_ img:CGImage,_ x:Double,_ y:Double,_ width:Double){
  c.translateBy(x:x,y:y+h);c.scaleBy(x:1,y:-1)
  c.draw(img,in:CGRect(x:0,y:0,width:width,height:h));c.restoreGState()
 }
+#if !APPSTORE
 if CommandLine.arguments.contains("--art"){
  let artwork=try! NSData(contentsOfFile:"AppIcon.png",options:[])
  let icon=CGImageSourceCreateImageAtIndex(CGImageSourceCreateWithData(artwork,nil)!,0,nil)!
@@ -61,6 +62,7 @@ if CommandLine.arguments.contains("--art"){
  for n in [16,32,128,256,512] {for m in 1...2 {render(n*m,"Cat.iconset/icon_\(n)x\(n)\(m==2 ? "@2x":"").png")}}
  render(720,"Batata.png",true);exit(0)
 }
+#endif
 func covers(_ f:CGRect,_ size:CGSize)->Bool {
  let inner=CGRect(origin:.zero,size:size).insetBy(dx:3,dy:3)
  return f.contains(inner)

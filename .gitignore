@@ -5,3 +5,11 @@ original.swift
 grumpy.swift
 beforePlay.swift
 beforeQuiet.swift
+xcuserdata/
+*.xcarchive
+*.xcuserstate
+DerivedData/
+*.provisionprofile
+*.p12
+*.p8
+*.cer

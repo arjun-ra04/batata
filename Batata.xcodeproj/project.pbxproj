@@ -1,0 +1,337 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0CB4B556F82E59EA12F10EA1 /* yawn.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CA7E0EA5827447991E63155 /* yawn.png */; };
+		4825E41726CBF3276434C30D /* asleep.png in Resources */ = {isa = PBXBuildFile; fileRef = F8EC03BD01C771DB1CE35EA3 /* asleep.png */; };
+		4D55BD104FD04FB30BEDDB6F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 9B053B65F212577A1C0E7E8C /* PrivacyInfo.xcprivacy */; };
+		79359BB5E05BF9EDBB3A0C59 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 64F93D9E3D12B072CCF0B189 /* Assets.xcassets */; };
+		810810CE60FE3DB1C2B541B5 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CC6D336A33FE13FA62FC8A3 /* main.swift */; };
+		95A06E14C23C3C51DEDE54EC /* leap.png in Resources */ = {isa = PBXBuildFile; fileRef = 47FA29471A0F8CB432DCBFF2 /* leap.png */; };
+		9C6E903D5E64A85B0178441C /* loaf.png in Resources */ = {isa = PBXBuildFile; fileRef = BD6633B33CB0295C63A43705 /* loaf.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09990A55643BC0B1017D0881 /* Batata.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Batata.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CC6D336A33FE13FA62FC8A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		47FA29471A0F8CB432DCBFF2 /* leap.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = leap.png; sourceTree = "<group>"; };
+		64F93D9E3D12B072CCF0B189 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9B053B65F212577A1C0E7E8C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		9CA7E0EA5827447991E63155 /* yawn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = yawn.png; sourceTree = "<group>"; };
+		BD6633B33CB0295C63A43705 /* loaf.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = loaf.png; sourceTree = "<group>"; };
+		F8EC03BD01C771DB1CE35EA3 /* asleep.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = asleep.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0399F680E6E3A258565B58F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				09990A55643BC0B1017D0881 /* Batata.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		352563BBBDBA9ED00D2DD1BC = {
+			isa = PBXGroup;
+			children = (
+				F8EC03BD01C771DB1CE35EA3 /* asleep.png */,
+				47FA29471A0F8CB432DCBFF2 /* leap.png */,
+				BD6633B33CB0295C63A43705 /* loaf.png */,
+				1CC6D336A33FE13FA62FC8A3 /* main.swift */,
+				9CA7E0EA5827447991E63155 /* yawn.png */,
+				8C64044E72AD19CBFC6F1177 /* App */,
+				0399F680E6E3A258565B58F6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8C64044E72AD19CBFC6F1177 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				64F93D9E3D12B072CCF0B189 /* Assets.xcassets */,
+				9B053B65F212577A1C0E7E8C /* PrivacyInfo.xcprivacy */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0321A019C561A3E0DEA15A0B /* Batata */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD6244977D3DCCB04C79C03B /* Build configuration list for PBXNativeTarget "Batata" */;
+			buildPhases = (
+				FA6D9843EC881F5467E10372 /* Sources */,
+				136D64F17D319116FEB360B4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Batata;
+			packageProductDependencies = (
+			);
+			productName = Batata;
+			productReference = 09990A55643BC0B1017D0881 /* Batata.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		85A43F6D879D9455FAE454E2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0321A019C561A3E0DEA15A0B = {
+						DevelopmentTeam = Q3R3HU9ZX2;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C1839D6ABF5C7A656EB5E51A /* Build configuration list for PBXProject "Batata" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 352563BBBDBA9ED00D2DD1BC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0399F680E6E3A258565B58F6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0321A019C561A3E0DEA15A0B /* Batata */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		136D64F17D319116FEB360B4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79359BB5E05BF9EDBB3A0C59 /* Assets.xcassets in Resources */,
+				4D55BD104FD04FB30BEDDB6F /* PrivacyInfo.xcprivacy in Resources */,
+				4825E41726CBF3276434C30D /* asleep.png in Resources */,
+				95A06E14C23C3C51DEDE54EC /* leap.png in Resources */,
+				9C6E903D5E64A85B0178441C /* loaf.png in Resources */,
+				0CB4B556F82E59EA12F10EA1 /* yawn.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA6D9843EC881F5467E10372 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				810810CE60FE3DB1C2B541B5 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D24BB60F23648022B22AE3B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Q3R3HU9ZX2;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D99CB15B0A9E704C77C6BF62 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Batata.entitlements;
+				COMBINE_HIDPI_IMAGES = NO;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arjunraman.batata;
+				PRODUCT_NAME = Batata;
+				SDKROOT = macosx;
+				STRIP_PNG_TEXT = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = APPSTORE;
+			};
+			name = Release;
+		};
+		F305B11109B30A3BF3EEE837 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Q3R3HU9ZX2;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F87E05B63926756A504736D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Batata.entitlements;
+				COMBINE_HIDPI_IMAGES = NO;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arjunraman.batata;
+				PRODUCT_NAME = Batata;
+				SDKROOT = macosx;
+				STRIP_PNG_TEXT = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = APPSTORE;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C1839D6ABF5C7A656EB5E51A /* Build configuration list for PBXProject "Batata" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F305B11109B30A3BF3EEE837 /* Debug */,
+				D24BB60F23648022B22AE3B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DD6244977D3DCCB04C79C03B /* Build configuration list for PBXNativeTarget "Batata" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F87E05B63926756A504736D6 /* Debug */,
+				D99CB15B0A9E704C77C6BF62 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 85A43F6D879D9455FAE454E2 /* Project object */;
+}

@@ -1,0 +1,46 @@
+# Source of truth for Batata.xcodeproj. After editing, run: xcodegen generate
+name: Batata
+options:
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: Q3R3HU9ZX2
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+targets:
+  Batata:
+    type: application
+    platform: macOS
+    sources:
+      - main.swift
+      - App/Assets.xcassets
+      - App/PrivacyInfo.xcprivacy
+      - loaf.png
+      - asleep.png
+      - yawn.png
+      - leap.png
+    settings:
+      base:
+        PRODUCT_NAME: Batata
+        PRODUCT_BUNDLE_IDENTIFIER: com.arjunraman.batata
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/Batata.entitlements
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: APPSTORE
+        COMBINE_HIDPI_IMAGES: NO
+        STRIP_PNG_TEXT: YES
+schemes:
+  Batata:
+    build:
+      targets:
+        Batata: all
+    run:
+      config: Debug
+    archive:
+      config: Release
