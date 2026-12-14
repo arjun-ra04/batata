@@ -15,7 +15,7 @@ cat > "$app/Info.plist" <<'PLIST'
 <key>LSUIElement</key><true/>
 </dict></plist>
 PLIST
-cp -X yawn.png leap.png reference.png loaf.png asleep.png "$app/Resources/"
+cp -X yawn.png leap.png loaf.png asleep.png "$app/Resources/"
 swiftc -module-cache-path /tmp/batataModules main.swift -o "$app/MacOS/Batata"
 "$app/MacOS/Batata" --art
 perl icon.pl > "$app/Resources/Cat.icns"
